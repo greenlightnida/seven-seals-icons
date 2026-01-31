@@ -1,0 +1,49 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="32" cy="32" r="30" fill="#1a1a2e" stroke="#1565C0" stroke-width="2"/>
+
+  <!-- Outer wax seal ring -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#1565C0" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- All-seeing eye (primary symbol) -->
+  <g transform="translate(18, 24)">
+    <!-- Eye outline -->
+    <ellipse cx="8" cy="6" rx="4" ry="5" fill="none" stroke="#1565C0" stroke-width="1.5"/>
+
+    <!-- Iris -->
+    <circle cx="8" cy="6" r="2.5" fill="none" stroke="#1565C0" stroke-width="1"/>
+
+    <!-- Pupil -->
+    <circle cx="8" cy="6" r="1.2" fill="#1565C0"/>
+
+    <!-- Light reflection -->
+    <circle cx="8.5" cy="5" r="0.4" fill="#1565C0" opacity="0.6"/>
+
+    <!-- Eye lashes -->
+    <path d="M 4 1 Q 8 0 12 1" fill="none" stroke="#1565C0" stroke-width="0.8"/>
+  </g>
+
+  <!-- Stars (secondary symbol) -->
+  <g transform="translate(28, 20)">
+    <!-- Center star -->
+    <g transform="translate(6, 6)">
+      <path d="M 0 -2 L 0.5 -0.5 L 2 0 L 0.5 0.5 L 0 2 L -0.5 0.5 L -2 0 L -0.5 -0.5 Z" fill="#1565C0" opacity="0.8"/>
+    </g>
+
+    <!-- Upper left star -->
+    <g transform="translate(2, 2)">
+      <path d="M 0 -1 L 0.3 -0.3 L 1 0 L 0.3 0.3 L 0 1 L -0.3 0.3 L -1 0 L -0.3 -0.3 Z" fill="#1565C0" opacity="0.6"/>
+    </g>
+
+    <!-- Lower right star -->
+    <g transform="translate(10, 10)">
+      <path d="M 0 -1 L 0.3 -0.3 L 1 0 L 0.3 0.3 L 0 1 L -0.3 0.3 L -1 0 L -0.3 -0.3 Z" fill="#1565C0" opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- Decorative corner marks -->
+  <circle cx="10" cy="10" r="1.5" fill="#1565C0" opacity="0.5"/>
+  <circle cx="54" cy="10" r="1.5" fill="#1565C0" opacity="0.5"/>
+  <circle cx="10" cy="54" r="1.5" fill="#1565C0" opacity="0.5"/>
+  <circle cx="54" cy="54" r="1.5" fill="#1565C0" opacity="0.5"/>
+</svg>

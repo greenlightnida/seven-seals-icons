@@ -1,0 +1,22 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+  <!-- Running figure -->
+  <circle cx="30" cy="22" r="2.5" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Body -->
+  <line x1="30" y1="24" x2="30" y2="32" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Left arm -->
+  <line x1="30" y1="26" x2="24" y2="24" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Right arm -->
+  <line x1="30" y1="26" x2="36" y2="28" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Left leg -->
+  <line x1="30" y1="32" x2="26" y2="40" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Right leg -->
+  <line x1="30" y1="32" x2="36" y2="38" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Timer symbol -->
+  <circle cx="38" cy="34" r="4" fill="none" stroke="#5A5A5A" stroke-width="1"/>
+  <line x1="38" y1="30" x2="38" y2="34" stroke="#5A5A5A" stroke-width="1"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#5A5A5A"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">4</text>
+</svg>

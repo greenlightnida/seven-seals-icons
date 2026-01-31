@@ -1,0 +1,40 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagonal background -->
+  <polygon points="32,8 48,16 48,32 32,40 16,32 16,16" fill="#1a1a2e" stroke="#C9973D" stroke-width="2"/>
+
+  <!-- Inner highlight -->
+  <polygon points="32,10 46,17 46,31 32,38 18,31 18,17" fill="none" stroke="#C9973D" stroke-width="1" opacity="0.4"/>
+
+  <!-- Spark/flame motif - starting point -->
+  <g transform="translate(32, 24)">
+    <!-- Spark lines radiating out -->
+    <g stroke="#C9973D" stroke-width="1.2" stroke-linecap="round">
+      <!-- Top spark -->
+      <line x1="0" y1="-6" x2="0" y2="-10"/>
+
+      <!-- Top-right spark -->
+      <line x1="4" y1="-4" x2="6" y2="-7"/>
+
+      <!-- Bottom-right spark -->
+      <line x1="4" y1="4" x2="6" y2="7"/>
+
+      <!-- Bottom spark -->
+      <line x1="0" y1="6" x2="0" y2="10"/>
+
+      <!-- Bottom-left spark -->
+      <line x1="-4" y1="4" x2="-6" y2="7"/>
+
+      <!-- Top-left spark -->
+      <line x1="-4" y1="-4" x2="-6" y2="-7"/>
+    </g>
+
+    <!-- Central dot -->
+    <circle cx="0" cy="0" r="1.5" fill="#C9973D"/>
+
+    <!-- Glow -->
+    <circle cx="0" cy="0" r="2.5" fill="none" stroke="#C9973D" stroke-width="0.8" opacity="0.5"/>
+  </g>
+
+  <!-- Label support area -->
+  <text x="32" y="52" text-anchor="middle" font-size="10" fill="#C9973D" opacity="0.7">SPARK</text>
+</svg>

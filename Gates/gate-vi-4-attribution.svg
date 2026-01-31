@@ -1,0 +1,21 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#1565C0" stroke-width="2"/>
+  <!-- Multi-path attribution -->
+  <!-- First touchpoint -->
+  <circle cx="24" cy="24" r="2.5" fill="none" stroke="#1565C0" stroke-width="1.5"/>
+  <!-- Middle touchpoint -->
+  <circle cx="32" cy="30" r="2.5" fill="none" stroke="#1565C0" stroke-width="1.5"/>
+  <!-- Final conversion -->
+  <circle cx="40" cy="36" r="2.5" fill="none" stroke="#1565C0" stroke-width="1.5"/>
+  <!-- Connection paths -->
+  <path d="M 26 25 Q 29 27 31 29" fill="none" stroke="#1565C0" stroke-width="1"/>
+  <path d="M 33 31 Q 36 33 39 35" fill="none" stroke="#1565C0" stroke-width="1"/>
+  <!-- Alternative path -->
+  <path d="M 26 25 Q 30 32 39 35" fill="none" stroke="#1565C0" stroke-width="0.5" opacity="0.5" stroke-dasharray="2,2"/>
+  <!-- Conversion indicator -->
+  <circle cx="40" cy="36" r="4" fill="none" stroke="#1565C0" stroke-width="1"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#1565C0"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">4</text>
+</svg>

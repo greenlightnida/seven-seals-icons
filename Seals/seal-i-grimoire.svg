@@ -1,0 +1,41 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="32" cy="32" r="30" fill="#1a1a2e" stroke="#C9973D" stroke-width="2"/>
+
+  <!-- Outer wax seal ring -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#C9973D" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Open book (primary symbol) -->
+  <g transform="translate(32, 32)">
+    <!-- Book spine -->
+    <line x1="-8" y1="-8" x2="-8" y2="8" stroke="#C9973D" stroke-width="1.5"/>
+
+    <!-- Left page -->
+    <path d="M -8 -8 L -2 -8 L -2 8 L -8 8 Z" fill="none" stroke="#C9973D" stroke-width="1.5"/>
+
+    <!-- Right page -->
+    <path d="M 2 -8 L 8 -8 L 8 8 L 2 8 Z" fill="none" stroke="#C9973D" stroke-width="1.5"/>
+
+    <!-- Page lines -->
+    <line x1="-6" y1="-4" x2="-2" y2="-4" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+    <line x1="-6" y1="-1" x2="-2" y2="-1" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+    <line x1="-6" y1="2" x2="-2" y2="2" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+
+    <line x1="2" y1="-4" x2="6" y2="-4" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+    <line x1="2" y1="-1" x2="6" y2="-1" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+    <line x1="2" y1="2" x2="6" y2="2" stroke="#C9973D" stroke-width="0.8" opacity="0.7"/>
+
+    <!-- Quill (secondary symbol) -->
+    <g transform="translate(10, -10)">
+      <path d="M 0 0 L 1 -6" stroke="#C9973D" stroke-width="1" stroke-linecap="round"/>
+      <path d="M 1 -6 L 3 -5" stroke="#C9973D" stroke-width="1"/>
+      <circle cx="3" cy="-5" r="0.8" fill="#C9973D"/>
+    </g>
+  </g>
+
+  <!-- Decorative corner marks (wax seal aesthetic) -->
+  <circle cx="10" cy="10" r="1.5" fill="#C9973D" opacity="0.5"/>
+  <circle cx="54" cy="10" r="1.5" fill="#C9973D" opacity="0.5"/>
+  <circle cx="10" cy="54" r="1.5" fill="#C9973D" opacity="0.5"/>
+  <circle cx="54" cy="54" r="1.5" fill="#C9973D" opacity="0.5"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="sealIIGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="600" fill="url(#sealIIGrad)"/>
+  <rect x="0" y="580" width="1500" height="20" fill="#4A4A4A"/>
+
+  <!-- Flask/Lab icon -->
+  <g transform="translate(200, 300)">
+    <path d="M-30 -80 L-30 -20 L-60 60 L60 60 L30 -20 L30 -80 Z" fill="none" stroke="#4A4A4A" stroke-width="3"/>
+    <ellipse cx="0" cy="30" rx="40" ry="20" fill="#4A4A4A" opacity="0.3"/>
+    <circle cx="-15" cy="20" r="8" fill="#666"/>
+    <circle cx="15" cy="35" r="6" fill="#555"/>
+  </g>
+
+  <g transform="translate(750, 500)">
+    <circle cx="-180" cy="0" r="12" fill="#4A4A4A"/>
+    <circle cx="-120" cy="0" r="12" fill="#4A4A4A" opacity="0.8"/>
+    <circle cx="-60" cy="0" r="12" fill="#4A4A4A" opacity="0.7"/>
+    <circle cx="0" cy="0" r="12" fill="#4A4A4A" opacity="0.6"/>
+    <circle cx="60" cy="0" r="12" fill="#4A4A4A" opacity="0.5"/>
+    <circle cx="120" cy="0" r="12" fill="#4A4A4A" opacity="0.4"/>
+    <circle cx="180" cy="0" r="12" fill="#4A4A4A" opacity="0.3"/>
+  </g>
+
+  <text x="750" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#666" letter-spacing="6">SEAL II</text>
+  <text x="750" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#888">THE LABORATORY</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#666">Project Management Methodology</text>
+  <text x="750" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#555">Scribe → Apprentice</text>
+</svg>

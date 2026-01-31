@@ -1,0 +1,18 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#2E7D32" stroke-width="2"/>
+  <!-- Sparkle/shine effect -->
+  <g transform="translate(32, 32)">
+    <!-- Center star -->
+    <path d="M 0 -6 L 1.5 -1.5 L 6 0 L 1.5 1.5 L 0 6 L -1.5 1.5 L -6 0 L -1.5 -1.5 Z" fill="#2E7D32"/>
+    <!-- Left sparkle -->
+    <path d="M -8 0 L -6 -2 L -4 0 L -6 2 Z" fill="#2E7D32"/>
+    <!-- Right sparkle -->
+    <path d="M 8 0 L 10 -2 L 12 0 L 10 2 Z" fill="#2E7D32"/>
+    <!-- Top sparkle -->
+    <path d="M 0 -10 L 2 -8 L 0 -6 L -2 -8 Z" fill="#2E7D32"/>
+  </g>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#2E7D32"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">7</text>
+</svg>

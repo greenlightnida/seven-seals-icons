@@ -1,0 +1,16 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+  <!-- Podium -->
+  <path d="M 24 40 L 28 28 L 36 28 L 40 40 Z" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Podium top -->
+  <rect x="26" y="26" width="12" height="2" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- People standing -->
+  <circle cx="20" cy="24" r="2" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <line x1="20" y1="26" x2="20" y2="32" stroke="#5A5A5A" stroke-width="1"/>
+  <circle cx="44" cy="24" r="2" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <line x1="44" y1="26" x2="44" y2="32" stroke="#5A5A5A" stroke-width="1"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#5A5A5A"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">5</text>
+</svg>

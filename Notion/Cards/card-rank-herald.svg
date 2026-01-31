@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="heraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a1515"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#heraldGrad)"/>
+  <rect x="0" y="290" width="400" height="10" fill="#FF6B6B"/>
+
+  <!-- Horn icon -->
+  <g transform="translate(200, 100)">
+    <path d="M-30 10 L30 -25 L35 -15 L35 15 L30 25 L-30 -10 Z" fill="#FF6B6B" opacity="0.4" stroke="#FF6B6B" stroke-width="2"/>
+    <ellipse cx="-30" cy="0" rx="8" ry="15" fill="#FF6B6B" opacity="0.6"/>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#FF6B6B">HERALD</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">After Seal IV</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Amplification mastery</text>
+</svg>

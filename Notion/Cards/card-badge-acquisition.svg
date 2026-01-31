@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="acquisitionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#acquisitionGrad)"/>
+
+  <g transform="translate(200, 110)">
+    <polygon points="0,-50 45,-25 45,25 0,50 -45,25 -45,-25" fill="#D0021B" opacity="0.2" stroke="#D0021B" stroke-width="3"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#D0021B" stroke-width="2" opacity="0.6"/>
+    <circle cx="0" cy="0" r="8" fill="#D0021B" opacity="0.5"/>
+    <line x1="14" y1="14" x2="28" y2="28" stroke="#D0021B" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#E85555">ACQUISITION</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">Badge of Seal V</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Paid advertising certified</text>
+</svg>

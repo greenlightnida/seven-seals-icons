@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="artisanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a2a20"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#artisanGrad)"/>
+  <rect x="0" y="290" width="400" height="10" fill="#50E3C2"/>
+
+  <!-- Gem icon -->
+  <g transform="translate(200, 100)">
+    <polygon points="0,-35 25,-10 15,30 -15,30 -25,-10" fill="#50E3C2" opacity="0.4" stroke="#50E3C2" stroke-width="2"/>
+    <polygon points="0,-35 10,-10 0,30 -10,-10" fill="#50E3C2" opacity="0.6"/>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#50E3C2">ARTISAN</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">After Seal III</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Commerce mastery</text>
+</svg>

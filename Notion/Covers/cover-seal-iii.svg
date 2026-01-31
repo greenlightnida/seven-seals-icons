@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="sealIIIGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a2a20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="600" fill="url(#sealIIIGrad)"/>
+  <rect x="0" y="580" width="1500" height="20" fill="#50E3C2"/>
+
+  <!-- Anvil/Forge icon -->
+  <g transform="translate(200, 300)">
+    <rect x="-50" y="20" width="100" height="40" rx="5" fill="#50E3C2" opacity="0.3" stroke="#50E3C2" stroke-width="2"/>
+    <rect x="-30" y="-40" width="60" height="60" fill="#50E3C2" opacity="0.2"/>
+    <path d="M-20 -60 L20 -60 L10 -40 L-10 -40 Z" fill="#50E3C2" opacity="0.4"/>
+  </g>
+
+  <g transform="translate(750, 500)">
+    <circle cx="-180" cy="0" r="12" fill="#50E3C2"/>
+    <circle cx="-120" cy="0" r="12" fill="#50E3C2" opacity="0.8"/>
+    <circle cx="-60" cy="0" r="12" fill="#50E3C2" opacity="0.7"/>
+    <circle cx="0" cy="0" r="12" fill="#50E3C2" opacity="0.6"/>
+    <circle cx="60" cy="0" r="12" fill="#50E3C2" opacity="0.5"/>
+    <circle cx="120" cy="0" r="12" fill="#50E3C2" opacity="0.4"/>
+    <circle cx="180" cy="0" r="12" fill="#50E3C2" opacity="0.3"/>
+  </g>
+
+  <text x="750" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#50E3C2" letter-spacing="6">SEAL III</text>
+  <text x="750" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#50E3C2">THE FORGE</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#888">Etsy Shop Optimization</text>
+  <text x="750" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#666">Apprentice → Artisan</text>
+</svg>

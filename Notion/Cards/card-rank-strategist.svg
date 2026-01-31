@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="strategistGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#strategistGrad)"/>
+  <rect x="0" y="290" width="400" height="10" fill="#D0021B"/>
+
+  <!-- Chess piece icon -->
+  <g transform="translate(200, 100)">
+    <ellipse cx="0" cy="30" rx="25" ry="8" fill="#D0021B" opacity="0.4"/>
+    <rect x="-15" y="10" width="30" height="20" fill="#D0021B" opacity="0.5"/>
+    <path d="M-10 10 Q-15 -10 0 -30 Q15 -10 10 10 Z" fill="#D0021B" opacity="0.6"/>
+    <circle cx="0" cy="-30" r="8" fill="#D0021B" opacity="0.7"/>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#E85555">STRATEGIST</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">After Seal V</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Acquisition mastery</text>
+</svg>

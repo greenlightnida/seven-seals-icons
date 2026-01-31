@@ -1,0 +1,41 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5A623;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D68910;stop-opacity:1" />
+    </linearGradient>
+    <filter id="amberGlow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Shield base -->
+  <path d="M 32 8 L 48 16 L 48 32 Q 48 48 32 56 Q 16 48 16 32 L 16 16 Z" fill="url(#amberGrad)" filter="url(#amberGlow)" stroke="#F5A623" stroke-width="1.5"/>
+
+  <!-- Ribbon left -->
+  <path d="M 16 16 L 12 20 L 14 28 L 20 25 Z" fill="#E8960A" opacity="0.8"/>
+
+  <!-- Ribbon right -->
+  <path d="M 48 16 L 52 20 L 50 28 L 44 25 Z" fill="#E8960A" opacity="0.8"/>
+
+  <!-- Central cornerstone (keystone shape) -->
+  <g transform="translate(32, 30)">
+    <!-- Keystone outline -->
+    <path d="M -6 -8 L 6 -8 L 8 0 L 8 8 L -8 8 L -8 0 Z" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.9"/>
+    <!-- Keystone fill -->
+    <path d="M -5 -7 L 5 -7 L 7 0 L 7 7 L -7 7 L -7 0 Z" fill="#FFFFFF" opacity="0.6"/>
+    <!-- Stack indicators -->
+    <line x1="-4" y1="-2" x2="4" y2="-2" stroke="#F5A623" stroke-width="0.8"/>
+    <line x1="-4" y1="2" x2="4" y2="2" stroke="#F5A623" stroke-width="0.8"/>
+  </g>
+
+  <!-- Laurel wreath -->
+  <g stroke="#FFFFFF" stroke-width="0.8" fill="none" opacity="0.7">
+    <path d="M 20 35 Q 18 38 20 42" />
+    <path d="M 44 35 Q 46 38 44 42" />
+  </g>
+</svg>

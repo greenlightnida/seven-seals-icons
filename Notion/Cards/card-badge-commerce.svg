@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="commerceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a2a20"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#commerceGrad)"/>
+
+  <g transform="translate(200, 110)">
+    <polygon points="0,-50 45,-25 45,25 0,50 -45,25 -45,-25" fill="#50E3C2" opacity="0.2" stroke="#50E3C2" stroke-width="3"/>
+    <circle cx="0" cy="-5" r="20" fill="none" stroke="#50E3C2" stroke-width="2" opacity="0.6"/>
+    <text x="0" y="3" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#50E3C2">$</text>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#50E3C2">COMMERCE</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">Badge of Seal III</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Etsy optimization certified</text>
+</svg>

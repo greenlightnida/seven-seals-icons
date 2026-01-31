@@ -1,0 +1,14 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#2E7D32" stroke-width="2"/>
+  <!-- Star rating -->
+  <path d="M 28 24 L 29 30 L 35 30 L 30 35 L 31 41 L 28 36 L 25 41 L 26 35 L 21 30 L 27 30 Z" fill="none" stroke="#2E7D32" stroke-width="1.5"/>
+  <!-- Speech bubble for review -->
+  <path d="M 38 28 L 44 28 L 44 38 L 40 38 L 38 40 L 38 38 Z" fill="none" stroke="#2E7D32" stroke-width="1.5" rx="1"/>
+  <!-- Review text lines -->
+  <line x1="40" y1="31" x2="42" y2="31" stroke="#2E7D32" stroke-width="0.5"/>
+  <line x1="40" y1="35" x2="42" y2="35" stroke="#2E7D32" stroke-width="0.5"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#2E7D32"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">6</text>
+</svg>

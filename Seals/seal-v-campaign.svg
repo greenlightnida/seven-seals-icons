@@ -1,0 +1,40 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="32" cy="32" r="30" fill="#1a1a2e" stroke="#B71C1C" stroke-width="2"/>
+
+  <!-- Outer wax seal ring -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#B71C1C" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Banner/flag (primary symbol) -->
+  <g transform="translate(16, 20)">
+    <!-- Flag pole -->
+    <line x1="2" y1="2" x2="2" y2="13" stroke="#B71C1C" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Flag cloth -->
+    <path d="M 2 3 L 10 2 L 10 7 Q 10 8 9 8 L 2 9 Z" fill="#B71C1C" opacity="0.6" stroke="#B71C1C" stroke-width="1"/>
+
+    <!-- Flag decorative wave -->
+    <path d="M 3 3 L 9 2" stroke="#B71C1C" stroke-width="0.8" opacity="0.7"/>
+  </g>
+
+  <!-- Sword (secondary symbol) -->
+  <g transform="translate(30, 18)">
+    <!-- Blade -->
+    <path d="M 6 2 L 7 12" stroke="#B71C1C" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Crossguard -->
+    <line x1="4" y1="11" x2="8" y2="11" stroke="#B71C1C" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Pommel -->
+    <circle cx="6.5" cy="13" r="0.8" fill="#B71C1C"/>
+
+    <!-- Blade shine -->
+    <path d="M 6.5 3 L 6.5 10" stroke="#B71C1C" stroke-width="0.6" opacity="0.5"/>
+  </g>
+
+  <!-- Decorative corner marks -->
+  <circle cx="10" cy="10" r="1.5" fill="#B71C1C" opacity="0.5"/>
+  <circle cx="54" cy="10" r="1.5" fill="#B71C1C" opacity="0.5"/>
+  <circle cx="10" cy="54" r="1.5" fill="#B71C1C" opacity="0.5"/>
+  <circle cx="54" cy="54" r="1.5" fill="#B71C1C" opacity="0.5"/>
+</svg>

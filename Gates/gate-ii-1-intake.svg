@@ -1,0 +1,15 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+  <!-- Funnel -->
+  <path d="M 20 20 L 44 20 L 36 32 L 28 32 Z" fill="none" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Funnel spout -->
+  <line x1="30" y1="32" x2="34" y2="42" stroke="#5A5A5A" stroke-width="1.5"/>
+  <line x1="28" y1="32" x2="36" y2="32" stroke="#5A5A5A" stroke-width="1.5"/>
+  <!-- Items in funnel -->
+  <circle cx="26" cy="24" r="2" fill="none" stroke="#5A5A5A" stroke-width="1"/>
+  <circle cx="38" cy="25" r="2" fill="none" stroke="#5A5A5A" stroke-width="1"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#5A5A5A"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">1</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="sealIGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a1f0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="600" fill="url(#sealIGrad)"/>
+
+  <!-- Amber accent line -->
+  <rect x="0" y="580" width="1500" height="20" fill="#F5A623"/>
+
+  <!-- Book/Grimoire icon -->
+  <g transform="translate(200, 300)">
+    <rect x="-60" y="-80" width="120" height="160" rx="5" fill="#F5A623" opacity="0.2" stroke="#F5A623" stroke-width="2"/>
+    <line x1="-40" y1="-60" x2="40" y2="-60" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+    <line x1="-40" y1="-30" x2="40" y2="-30" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+    <line x1="-40" y1="30" x2="20" y2="30" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- Gate dots (7) -->
+  <g transform="translate(750, 500)">
+    <circle cx="-180" cy="0" r="12" fill="#F5A623"/>
+    <circle cx="-120" cy="0" r="12" fill="#F5A623" opacity="0.8"/>
+    <circle cx="-60" cy="0" r="12" fill="#F5A623" opacity="0.7"/>
+    <circle cx="0" cy="0" r="12" fill="#F5A623" opacity="0.6"/>
+    <circle cx="60" cy="0" r="12" fill="#F5A623" opacity="0.5"/>
+    <circle cx="120" cy="0" r="12" fill="#F5A623" opacity="0.4"/>
+    <circle cx="180" cy="0" r="12" fill="#F5A623" opacity="0.3"/>
+  </g>
+
+  <!-- Text -->
+  <text x="750" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#F5A623" letter-spacing="6">SEAL I</text>
+  <text x="750" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#F5A623">THE GRIMOIRE</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#888">Infrastructure & Digital Workspace</text>
+  <text x="750" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#666">Spark → Scribe</text>
+</svg>

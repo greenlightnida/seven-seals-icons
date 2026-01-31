@@ -1,0 +1,19 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#FFD700" stroke-width="2"/>
+  <!-- Rocket going live -->
+  <path d="M 28 18 L 32 28 L 28 32 L 24 28 Z" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Rocket body -->
+  <rect x="30" y="28" width="4" height="8" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Rocket fins -->
+  <path d="M 28 34 L 24 38 L 26 36 Z" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <path d="M 36 34 L 40 38 L 38 36 Z" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Globe -->
+  <circle cx="36" cy="36" r="4" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <path d="M 32 34 Q 36 36 40 34" fill="none" stroke="#FFD700" stroke-width="0.5"/>
+  <!-- Flame -->
+  <path d="M 30 36 L 28 42 L 32 39 L 36 42 L 34 36 Z" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#FFD700"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">6</text>
+</svg>

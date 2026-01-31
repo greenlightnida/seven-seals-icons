@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="amplificationGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a1515"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#amplificationGrad)"/>
+
+  <g transform="translate(200, 110)">
+    <polygon points="0,-50 45,-25 45,25 0,50 -45,25 -45,-25" fill="#FF6B6B" opacity="0.2" stroke="#FF6B6B" stroke-width="3"/>
+    <path d="M-15 15 L15 -15 M-15 -15 L15 15" stroke="#FF6B6B" stroke-width="3" opacity="0.6"/>
+    <circle cx="0" cy="0" r="8" fill="#FF6B6B" opacity="0.5"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#FF6B6B" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#FF6B6B">AMPLIFICATION</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888">Badge of Seal IV</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Social media certified</text>
+</svg>

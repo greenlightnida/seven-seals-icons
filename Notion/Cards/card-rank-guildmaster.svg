@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="guildmasterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a2a0a"/>
+    </linearGradient>
+    <filter id="gmGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#guildmasterGrad)"/>
+  <rect x="0" y="290" width="400" height="10" fill="#F8E71C"/>
+
+  <!-- Crown icon -->
+  <g transform="translate(200, 95)" filter="url(#gmGlow)">
+    <path d="M-35 30 L-35 0 L-20 15 L0 -25 L20 15 L35 0 L35 30 Z" fill="#F8E71C" opacity="0.8"/>
+    <circle cx="-20" cy="-5" r="5" fill="#F8E71C"/>
+    <circle cx="0" cy="-30" r="6" fill="#F8E71C"/>
+    <circle cx="20" cy="-5" r="5" fill="#F8E71C"/>
+  </g>
+
+  <text x="200" y="195" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F8E71C" filter="url(#gmGlow)">★ GUILDMASTER ★</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#F8E71C">After Seal VII</text>
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">Complete mastery achieved</text>
+</svg>

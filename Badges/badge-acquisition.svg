@@ -1,0 +1,56 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#D0021B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
+    </linearGradient>
+    <filter id="crimsonGlow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Shield base -->
+  <path d="M 32 8 L 48 16 L 48 32 Q 48 48 32 56 Q 16 48 16 32 L 16 16 Z" fill="url(#crimsonGrad)" filter="url(#crimsonGlow)" stroke="#D0021B" stroke-width="1.5"/>
+
+  <!-- Ribbon left -->
+  <path d="M 16 16 L 12 20 L 14 28 L 20 25 Z" fill="#A00116" opacity="0.8"/>
+
+  <!-- Ribbon right -->
+  <path d="M 48 16 L 52 20 L 50 28 L 44 25 Z" fill="#A00116" opacity="0.8"/>
+
+  <!-- Magnet with attraction lines -->
+  <g transform="translate(32, 30)">
+    <!-- Magnet U-shape -->
+    <path d="M -4 -3 L -4 3 Q -4 5 -2 5 L 2 5 Q 4 5 4 3 L 4 -3" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
+
+    <!-- North pole indicator -->
+    <text x="-2.5" y="-1" font-size="2" fill="#FFFFFF" text-anchor="middle" font-weight="bold">N</text>
+
+    <!-- South pole indicator -->
+    <text x="2.5" y="-1" font-size="2" fill="#FFFFFF" text-anchor="middle" font-weight="bold">S</text>
+
+    <!-- Attraction arrows/lines converging -->
+    <g stroke="#FFFFFF" stroke-width="0.6" opacity="0.8">
+      <path d="M -6 2 L -4.5 2" marker-end="url(#arrowhead)"/>
+      <path d="M 6 2 L 4.5 2" marker-end="url(#arrowhead)"/>
+      <path d="M -5 -4 L -4 -3" marker-end="url(#arrowhead)"/>
+      <path d="M 5 -4 L 4 -3" marker-end="url(#arrowhead)"/>
+    </g>
+  </g>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#FFFFFF" />
+    </marker>
+  </defs>
+
+  <!-- Laurel wreath -->
+  <g stroke="#FFFFFF" stroke-width="0.8" fill="none" opacity="0.7">
+    <path d="M 20 35 Q 18 38 20 42" />
+    <path d="M 44 35 Q 46 38 44 42" />
+  </g>
+</svg>

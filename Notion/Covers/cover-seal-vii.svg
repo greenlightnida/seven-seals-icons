@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="sealVIIGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a2a0a"/>
+    </linearGradient>
+    <filter id="goldGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1500" height="600" fill="url(#sealVIIGrad)"/>
+  <rect x="0" y="580" width="1500" height="20" fill="#F8E71C"/>
+
+  <!-- Castle/Citadel icon -->
+  <g transform="translate(200, 300)">
+    <rect x="-50" y="-20" width="100" height="80" fill="#F8E71C" opacity="0.2" stroke="#F8E71C" stroke-width="2"/>
+    <rect x="-60" y="-60" width="30" height="40" fill="#F8E71C" opacity="0.3"/>
+    <rect x="30" y="-60" width="30" height="40" fill="#F8E71C" opacity="0.3"/>
+    <rect x="-15" y="-80" width="30" height="60" fill="#F8E71C" opacity="0.4"/>
+    <path d="M-15 -80 L0 -100 L15 -80 Z" fill="#F8E71C" opacity="0.5"/>
+  </g>
+
+  <g transform="translate(750, 500)">
+    <circle cx="-180" cy="0" r="12" fill="#F8E71C"/>
+    <circle cx="-120" cy="0" r="12" fill="#F8E71C" opacity="0.8"/>
+    <circle cx="-60" cy="0" r="12" fill="#F8E71C" opacity="0.7"/>
+    <circle cx="0" cy="0" r="12" fill="#F8E71C" opacity="0.6"/>
+    <circle cx="60" cy="0" r="12" fill="#F8E71C" opacity="0.5"/>
+    <circle cx="120" cy="0" r="12" fill="#F8E71C" opacity="0.4"/>
+    <circle cx="180" cy="0" r="12" fill="#F8E71C" opacity="0.3"/>
+  </g>
+
+  <text x="750" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#F8E71C" letter-spacing="6">SEAL VII</text>
+  <text x="750" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#F8E71C" filter="url(#goldGlow)">THE CITADEL</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#888">Website & Mastery</text>
+  <text x="750" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#F8E71C">Oracle → ★ GUILDMASTER ★</text>
+</svg>

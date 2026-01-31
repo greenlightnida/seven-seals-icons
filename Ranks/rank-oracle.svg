@@ -1,0 +1,43 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagonal background -->
+  <polygon points="32,8 48,16 48,32 32,40 16,32 16,16" fill="#1a1a2e" stroke="#1565C0" stroke-width="2"/>
+
+  <!-- Inner highlight -->
+  <polygon points="32,10 46,17 46,31 32,38 18,31 18,17" fill="none" stroke="#1565C0" stroke-width="1" opacity="0.4"/>
+
+  <!-- Oracle - All-seeing eye with data streams -->
+  <g transform="translate(32, 24)">
+    <!-- Central all-seeing eye (from seal VI) -->
+    <g transform="translate(0, 0)">
+      <ellipse cx="0" cy="0" rx="2.5" ry="3" fill="none" stroke="#1565C0" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="1.5" fill="none" stroke="#1565C0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="0.8" fill="#1565C0"/>
+      <circle cx="0.3" cy="-0.8" r="0.3" fill="#1565C0" opacity="0.6"/>
+    </g>
+
+    <!-- Data streams (cosmic energy) -->
+    <!-- Left stream -->
+    <g transform="translate(-5, 0)" stroke="#1565C0" stroke-width="0.9" opacity="0.7">
+      <path d="M 0 -1 L 2 -0.5 L 2.5 0" fill="none" stroke-linecap="round"/>
+      <circle cx="2.5" cy="0" r="0.3" fill="#1565C0" opacity="0.6"/>
+    </g>
+
+    <!-- Right stream -->
+    <g transform="translate(5, 0)" stroke="#1565C0" stroke-width="0.9" opacity="0.7">
+      <path d="M 0 -1 L -2 -0.5 L -2.5 0" fill="none" stroke-linecap="round"/>
+      <circle cx="-2.5" cy="0" r="0.3" fill="#1565C0" opacity="0.6"/>
+    </g>
+
+    <!-- Cosmic stars around eye -->
+    <g transform="translate(-4, -4)">
+      <path d="M 0 -0.8 L 0.2 -0.2 L 0.8 0 L 0.2 0.2 L 0 0.8 L -0.2 0.2 L -0.8 0 L -0.2 -0.2 Z" fill="#1565C0" opacity="0.6"/>
+    </g>
+
+    <g transform="translate(4, 4)">
+      <path d="M 0 -0.8 L 0.2 -0.2 L 0.8 0 L 0.2 0.2 L 0 0.8 L -0.2 0.2 L -0.8 0 L -0.2 -0.2 Z" fill="#1565C0" opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- Label support area -->
+  <text x="32" y="52" text-anchor="middle" font-size="10" fill="#1565C0" opacity="0.7">ORACLE</text>
+</svg>

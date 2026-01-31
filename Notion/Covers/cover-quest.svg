@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="questGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f0f1a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1500" height="600" fill="url(#questGrad)"/>
+
+  <!-- Decorative stars -->
+  <g fill="#F8E71C" opacity="0.3">
+    <circle cx="100" cy="100" r="2"/>
+    <circle cx="250" cy="180" r="1.5"/>
+    <circle cx="400" cy="80" r="2"/>
+    <circle cx="550" cy="150" r="1"/>
+    <circle cx="700" cy="50" r="2"/>
+    <circle cx="900" cy="120" r="1.5"/>
+    <circle cx="1100" cy="90" r="2"/>
+    <circle cx="1250" cy="160" r="1"/>
+    <circle cx="1400" cy="70" r="1.5"/>
+    <circle cx="150" cy="500" r="1.5"/>
+    <circle cx="350" cy="520" r="2"/>
+    <circle cx="600" cy="550" r="1"/>
+    <circle cx="850" cy="530" r="1.5"/>
+    <circle cx="1150" cy="510" r="2"/>
+    <circle cx="1350" cy="540" r="1"/>
+  </g>
+
+  <!-- Seven Seals Arc -->
+  <g transform="translate(750, 450)">
+    <circle cx="-300" cy="0" r="25" fill="#F5A623" opacity="0.8"/>
+    <circle cx="-200" cy="-80" r="25" fill="#4A4A4A" opacity="0.8"/>
+    <circle cx="-100" cy="-120" r="25" fill="#50E3C2" opacity="0.8"/>
+    <circle cx="0" cy="-140" r="25" fill="#FF6B6B" opacity="0.8"/>
+    <circle cx="100" cy="-120" r="25" fill="#D0021B" opacity="0.8"/>
+    <circle cx="200" cy="-80" r="25" fill="#4A90E2" opacity="0.8"/>
+    <circle cx="300" cy="0" r="25" fill="#F8E71C" opacity="0.8"/>
+  </g>
+
+  <!-- Central flame -->
+  <g transform="translate(750, 220)" filter="url(#glow)">
+    <path d="M0 80 Q-30 40 -20 0 Q-10 -40 0 -80 Q10 -40 20 0 Q30 40 0 80" fill="#F8E71C" opacity="0.9"/>
+    <path d="M0 60 Q-20 30 -12 0 Q-6 -30 0 -50 Q6 -30 12 0 Q20 30 0 60" fill="#FF6B6B" opacity="0.8"/>
+    <path d="M0 40 Q-10 20 -6 0 Q-3 -15 0 -25 Q3 -15 6 0 Q10 20 0 40" fill="#fff" opacity="0.6"/>
+  </g>
+
+  <!-- Title -->
+  <text x="750" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#F8E71C" filter="url(#glow)">THE SEVEN SEALS</text>
+  <text x="750" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#888" letter-spacing="8">SPARK TO GUILDMASTER</text>
+</svg>

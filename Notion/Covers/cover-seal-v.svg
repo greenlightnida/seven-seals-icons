@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600">
+  <defs>
+    <linearGradient id="sealVGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="600" fill="url(#sealVGrad)"/>
+  <rect x="0" y="580" width="1500" height="20" fill="#D0021B"/>
+
+  <!-- Banner/Flag icon -->
+  <g transform="translate(200, 300)">
+    <line x1="-40" y1="-80" x2="-40" y2="80" stroke="#D0021B" stroke-width="4"/>
+    <path d="M-40 -80 L60 -50 L60 30 L-40 0 Z" fill="#D0021B" opacity="0.4" stroke="#D0021B" stroke-width="2"/>
+    <circle cx="-40" cy="-80" r="8" fill="#D0021B"/>
+  </g>
+
+  <g transform="translate(750, 500)">
+    <circle cx="-180" cy="0" r="12" fill="#D0021B"/>
+    <circle cx="-120" cy="0" r="12" fill="#D0021B" opacity="0.8"/>
+    <circle cx="-60" cy="0" r="12" fill="#D0021B" opacity="0.7"/>
+    <circle cx="0" cy="0" r="12" fill="#D0021B" opacity="0.6"/>
+    <circle cx="60" cy="0" r="12" fill="#D0021B" opacity="0.5"/>
+    <circle cx="120" cy="0" r="12" fill="#D0021B" opacity="0.4"/>
+    <circle cx="180" cy="0" r="12" fill="#D0021B" opacity="0.3"/>
+  </g>
+
+  <text x="750" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#D0021B" letter-spacing="6">SEAL V</text>
+  <text x="750" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#E85555">THE CAMPAIGN</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#888">Paid Advertising</text>
+  <text x="750" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#666">Herald → Strategist</text>
+</svg>

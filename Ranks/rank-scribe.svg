@@ -1,0 +1,31 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagonal background -->
+  <polygon points="32,8 48,16 48,32 32,40 16,32 16,16" fill="#1a1a2e" stroke="#C9973D" stroke-width="2"/>
+
+  <!-- Inner highlight -->
+  <polygon points="32,10 46,17 46,31 32,38 18,31 18,17" fill="none" stroke="#C9973D" stroke-width="1" opacity="0.4"/>
+
+  <!-- Scribe symbols - quill and book -->
+  <g transform="translate(32, 24)">
+    <!-- Book -->
+    <g transform="translate(-4, -1)">
+      <path d="M -2 -3 L -2 5 L 2 5 L 2 -3 Z" fill="none" stroke="#C9973D" stroke-width="1.5"/>
+      <line x1="0" y1="-3" x2="0" y2="5" stroke="#C9973D" stroke-width="0.8" opacity="0.6"/>
+      <line x1="-1" y1="0" x2="1" y2="0" stroke="#C9973D" stroke-width="0.8" opacity="0.5"/>
+      <line x1="-1" y1="2" x2="1" y2="2" stroke="#C9973D" stroke-width="0.8" opacity="0.5"/>
+    </g>
+
+    <!-- Quill pen -->
+    <g transform="translate(4, -2)">
+      <path d="M 0 -2 L 1 4" stroke="#C9973D" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M 1 4 L 3 5" stroke="#C9973D" stroke-width="1"/>
+      <circle cx="3" cy="5" r="0.6" fill="#C9973D" opacity="0.8"/>
+    </g>
+
+    <!-- Decorative flourish -->
+    <path d="M -8 6 Q -4 4 0 6" fill="none" stroke="#C9973D" stroke-width="1" opacity="0.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Label support area -->
+  <text x="32" y="52" text-anchor="middle" font-size="10" fill="#C9973D" opacity="0.7">SCRIBE</text>
+</svg>

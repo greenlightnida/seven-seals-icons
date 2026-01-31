@@ -1,0 +1,61 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sapphireGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:1" />
+    </linearGradient>
+    <filter id="sapphireGlow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Shield base -->
+  <path d="M 32 8 L 48 16 L 48 32 Q 48 48 32 56 Q 16 48 16 32 L 16 16 Z" fill="url(#sapphireGrad)" filter="url(#sapphireGlow)" stroke="#4A90E2" stroke-width="1.5"/>
+
+  <!-- Ribbon left -->
+  <path d="M 16 16 L 12 20 L 14 28 L 20 25 Z" fill="#3B7BD9" opacity="0.8"/>
+
+  <!-- Ribbon right -->
+  <path d="M 48 16 L 52 20 L 50 28 L 44 25 Z" fill="#3B7BD9" opacity="0.8"/>
+
+  <!-- Eye with data/crystal ball -->
+  <g transform="translate(32, 28)">
+    <!-- Eye outline -->
+    <ellipse cx="0" cy="0" rx="5" ry="4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Iris/pupil -->
+    <circle cx="0" cy="0" r="2" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Inner pupil (insight) -->
+    <circle cx="0" cy="0" r="1" fill="#4A90E2"/>
+
+    <!-- Data streams (sparkles around eye) -->
+    <g fill="#FFFFFF" opacity="0.7">
+      <circle cx="6.5" cy="-1.5" r="0.5"/>
+      <circle cx="6.5" cy="2" r="0.5"/>
+      <circle cx="-6.5" cy="-1" r="0.5"/>
+      <circle cx="-6.5" cy="2.5" r="0.5"/>
+    </g>
+
+    <!-- Eyelid marks -->
+    <path d="M -5 -4 Q 0 -4.5 5 -4" fill="none" stroke="#FFFFFF" stroke-width="0.6" opacity="0.7"/>
+    <path d="M -5 4 Q 0 4.5 5 4" fill="none" stroke="#FFFFFF" stroke-width="0.6" opacity="0.7"/>
+
+    <!-- Chart element (small bars below eye) -->
+    <g stroke="#FFFFFF" stroke-width="0.6" opacity="0.7">
+      <line x1="-2.5" y1="6" x2="-2.5" y2="7.5"/>
+      <line x1="0" y1="5.5" x2="0" y2="7.5"/>
+      <line x1="2.5" y1="6" x2="2.5" y2="7.5"/>
+    </g>
+  </g>
+
+  <!-- Laurel wreath -->
+  <g stroke="#FFFFFF" stroke-width="0.8" fill="none" opacity="0.7">
+    <path d="M 20 35 Q 18 38 20 42" />
+    <path d="M 44 35 Q 46 38 44 42" />
+  </g>
+</svg>

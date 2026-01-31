@@ -1,0 +1,15 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular border -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#2E7D32" stroke-width="2"/>
+  <!-- Camera body -->
+  <rect x="22" y="24" width="20" height="16" fill="none" stroke="#2E7D32" stroke-width="1.5" rx="1"/>
+  <!-- Lens -->
+  <circle cx="32" cy="32" r="7" fill="none" stroke="#2E7D32" stroke-width="2"/>
+  <!-- Inner lens element -->
+  <circle cx="32" cy="32" r="4" fill="none" stroke="#2E7D32" stroke-width="1"/>
+  <!-- Viewfinder -->
+  <rect x="24" y="26" width="4" height="3" fill="none" stroke="#2E7D32" stroke-width="1"/>
+  <!-- Number badge -->
+  <circle cx="48" cy="48" r="6" fill="#2E7D32"/>
+  <text x="48" y="50" font-size="8" font-weight="bold" fill="#1A1A1F" text-anchor="middle" dominant-baseline="middle">3</text>
+</svg>
